@@ -1,201 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#acd1c2">
-  <meta name="description" content="Listen to Brainwave by Yandl Shyr. EAD Vol II is out 5 February 2027.">
-  <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://yandlshyr-ead.github.io/brainwave/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yandlshyr-ead.github.io/brainwave/">
-  <meta property="og:title" content="Brainwave · Yandl Shyr">
-  <meta property="og:description" content="Play the full track. EAD Vol II is out 5 February 2027.">
-  <meta property="og:image" content="https://yandlshyr-ead.github.io/brainwave/brainwave-cover.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
-  <meta property="og:image:alt" content="Brainwave single artwork by Adam Menzies">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>Brainwave · Yandl Shyr</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #292b23;
-      --mint: #acd1c2;
-      --amber: #ffba29;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dec9de">
+<title>EAD Vol II Singles | Yandl Shyr</title>
+<meta name="description" content="Hoarders’ Ball and Brainwave by Yandl Shyr. EAD Vol II is out 5 February 2027.">
+<link rel="canonical" href="https://yandlshyr-ead.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yandlshyr-ead.github.io/">
+<meta property="og:title" content="EAD Vol II Singles | Yandl Shyr">
+<meta property="og:description" content="Listen to Hoarders’ Ball and Brainwave.">
+<meta property="og:image" content="https://yandlshyr-ead.github.io/hoarders-ball-cover.jpg">
+<meta property="og:image:alt" content="Hoarders’ Ball artwork by Adam Menzies">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--ink:#252b26;--mint:#acd1c2;--paper:#f7f5e9;--gold:#ffba29}*{box-sizing:border-box}body{margin:0;background:var(--mint);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{width:min(100%,29rem);margin:0 auto;padding:1.5rem 1.125rem 2.25rem}header{text-align:center;margin-bottom:1.1rem}.cover{display:block;width:clamp(7.5rem,36vw,10.5rem);height:auto;margin:0 auto .85rem;border:1px solid var(--ink);border-radius:.65rem;box-shadow:3px 4px 0 var(--ink)}.artist{margin:0;font-size:.875rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}h1{margin:.12em 0 0;font:700 clamp(2.65rem,11vw,4rem)/1 Georgia,serif;letter-spacing:-.045em}header p:last-child{margin:.45rem 0 0;font-size:.94rem}ul{list-style:none;padding:0;margin:0;display:grid;gap:.53rem}.platform{display:flex;align-items:center;justify-content:center;min-height:3rem;padding:.55rem 1rem;border:1px solid var(--ink);border-radius:.5rem;background:var(--paper);color:var(--ink);font-weight:700;text-decoration:none}li:first-child .platform{background:var(--gold)}.platform:hover{box-shadow:2px 2px 0 var(--ink)}a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}details{border-top:1px solid var(--ink);margin:1.35rem 0 0;padding-top:.8rem}summary{min-height:2.75rem;cursor:pointer;font-size:.93rem;font-weight:700}audio{width:100%;display:block;margin:.25rem 0 .8rem}.downloads{display:flex;gap:.65rem 1.2rem;flex-wrap:wrap}.downloads a{color:inherit;font-weight:680;text-underline-offset:.2em}footer{text-align:center;margin-top:.85rem;font-size:.85rem}
 
-    * { box-sizing: border-box; }
-    body {
-      display: grid;
-      place-items: center;
-      min-height: 100vh;
-      min-height: 100svh;
-      margin: 0;
-      background: var(--mint);
-      color: var(--ink);
-      font: 1rem/1.5 system-ui, sans-serif;
-    }
-
-    main {
-      display: grid;
-      align-items: center;
-      gap: 1.5rem;
-      width: min(100%, 28rem);
-      padding: 1rem 1rem 1.75rem;
-    }
-
-    .cover {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--ink);
-      border-radius: 1rem;
-    }
-
-    .artist {
-      margin: 0;
-      font-size: .75rem;
-      font-weight: 760;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: .12em 0 .38em;
-      font: bold clamp(2.65rem, 10vw, 4.5rem)/1 Georgia, serif;
-      letter-spacing: -.055em;
-    }
-
-    button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: .65rem;
-      width: 100%;
-      min-height: 3.3rem;
-      padding: .7rem 1rem;
-      border: 1.5px solid var(--ink);
-      border-radius: 2rem;
-      box-shadow: 3px 4px 0 var(--ink);
-      background: var(--amber);
-      color: var(--ink);
-      font: inherit;
-      font-weight: 760;
-      cursor: pointer;
-    }
-
-    button[hidden] { display: none; }
-    button:hover { background: #ffca56; }
-    button:focus-visible {
-      outline: 3px solid var(--ink);
-      outline-offset: 6px;
-    }
-
-    audio {
-      display: block;
-      width: 100%;
-      margin-top: 1rem;
-    }
-
-    .downloads { margin: 1rem 0; display: flex; gap: .75rem 1rem; flex-wrap: wrap; align-items: center; }
-    .downloads a { color: inherit; font-weight: 650; text-underline-offset: .2em; }
-    .downloads a:first-child { display: inline-block; border: 1px solid currentColor; border-radius: 100px; padding: .65rem .95rem; text-decoration: none; }
-    .downloads a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-    .status {
-      margin: .65rem 0 0;
-      font-size: .875rem;
-    }
-
-    .status:empty { display: none; }
-    .release {
-      margin: 1.4rem 0 0;
-      padding-top: .9rem;
-      border-top: 1px solid var(--ink);
-      font-size: .9rem;
-    }
-
-    .credit {
-      margin: .25rem 0 0;
-      font-size: .75rem;
-    }
-
-    @media (min-width: 48rem) {
-      main {
-        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-        gap: clamp(2rem, 5vw, 4.5rem);
-        width: min(100%, 59rem);
-        padding: 2rem;
-      }
-    }
-  </style>
+:root{--lilac:#dec9de}body{background:var(--lilac)}
+main{padding:0;overflow:hidden;border-inline:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+.record{padding:1.45rem 1.125rem 1.6rem}.record+.record{border-top:1px solid var(--ink)}
+#brainwave{background:var(--mint)}h2{margin:.12em 0 0;font:700 clamp(2.65rem,11vw,4rem)/1 Georgia,serif;letter-spacing:-.045em}
+.eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;font-weight:760;margin:0 0 .55rem}
+.press{display:block;text-align:center;color:inherit;text-underline-offset:.2em;font-size:.91rem;font-weight:760;margin:0 0 .7rem}
+footer{margin:0;padding:1rem 0 1.2rem;border-top:1px solid var(--ink);background:var(--mint)}
+</style>
 </head>
-<body>
-  <main>
-    <img class="cover" src="/brainwave/brainwave-cover.jpg" width="1200" height="1200"
-      alt="Brainwave single artwork by Adam Menzies">
-    <section aria-labelledby="track-title">
-      <p class="artist">Yandl Shyr</p>
-      <h1 id="track-title">Brainwave</h1>
-      <button id="play-button" type="button" aria-controls="track" hidden>
-        <span id="play-icon" aria-hidden="true">▶</span>
-        <span id="play-label">Play Brainwave</span>
-      </button>
-      <audio id="track" controls controlslist="nodownload" preload="none"
-        aria-label="Brainwave by Yandl Shyr" src="/brainwave/brainwave.mp3">
-        Audio playback is unavailable in this browser.
-      </audio>
-      <p class="status" id="play-status" role="status"></p>
-      <div class="downloads">
-        <a href="https://drive.usercontent.google.com/download?id=1qj16F5ncAdgZg7013t_MX1lQjV2Bx2yg&amp;export=download&amp;confirm=t">Download WAV</a>
-        <a href="/brainwave/brainwave.mp3">Open MP3</a>
-      </div>
-      <p class="release">Lead single from <strong>EAD Vol II</strong>. Album out <time datetime="2027-02-05">5 February 2027</time>.</p>
-      <p>Double bass and pulsing percussion carry drifting guitars and layered vocal harmonies.</p>
-      <p class="credit">Written, performed and produced by Yandl Shyr</p>
-      <p class="credit">Mixed and mastered by Tom Smith (Son of Philip) at TGS Mastering</p>
-      <p class="credit">Artwork by Adam Menzies</p>
-    </section>
-  </main>
-  <script>
-    const track = document.getElementById('track');
-    const button = document.getElementById('play-button');
-    const icon = document.getElementById('play-icon');
-    const label = document.getElementById('play-label');
-    const status = document.getElementById('play-status');
-
-    function updateButton() {
-      const playing = !track.paused && !track.ended;
-      icon.textContent = playing ? '❚❚' : '▶';
-      label.textContent = playing ? 'Pause Brainwave' : 'Play Brainwave';
-    }
-
-    button.addEventListener('click', async () => {
-      status.textContent = '';
-      if (!track.paused && !track.ended) {
-        track.pause();
-        return;
-      }
-
-      try {
-        await track.play();
-      } catch (error) {
-        if (error.name !== 'AbortError') {
-          status.textContent = 'Playback couldn’t start. Try again or open this link in your browser.';
-        }
-        updateButton();
-      }
-    });
-
-    track.addEventListener('play', updateButton);
-    track.addEventListener('playing', () => { status.textContent = ''; });
-    track.addEventListener('pause', updateButton);
-    track.addEventListener('ended', updateButton);
-    track.addEventListener('error', () => {
-      status.textContent = 'The audio couldn’t load. Try refreshing the page.';
-      updateButton();
-    });
-    button.hidden = false;
-  </script>
+<body><main>
+<article class="record" id="hoarders-ball" aria-labelledby="hoarders-title">
+<header>
+<img class="cover" src="/hoarders-ball-cover.jpg" width="1200" height="1200" alt="Hoarders’ Ball single artwork by Adam Menzies">
+<p class="artist">Yandl Shyr</p>
+<h1 id="hoarders-title">Hoarders’ Ball</h1>
+<p>Second single from <em>EAD Vol II</em></p>
+</header>
+<a class="press" href="#hoarders-epk">Radio, DJ &amp; press EPK</a>
+<nav aria-label="Listen to Hoarders’ Ball"><ul>
+<li><a class="platform" href="https://open.spotify.com/track/0vCflMn533NlC092qhCfHt">Spotify</a></li>
+<li><a class="platform" href="https://music.apple.com/gb/song/hoarders-ball/6841749370">Apple Music</a></li>
+<li><a class="platform" href="https://distrokid.com/hyperfollow/yandlshyr/hoarders-ball">More platforms</a></li>
+</ul></nav>
+<details id="hoarders-epk"><summary>Radio, DJ &amp; press EPK</summary>
+<p>A line from the chorus hangs over the ambient intro before the guitars kick in. The chorus pares back to eerie vocal loops, then the track builds to a widescreen, New Order-like finish.</p>
+<p>4:54 · ISRC QTAFG2600826 · Released 18 December 2026</p>
+<p>Written, performed and produced by Yandl Shyr. Mixed and mastered by Tom Smith (Son of Philip) at TGS Mastering. Artwork by Adam Menzies.</p>
+</details>
+</article>
+<article class="record" id="brainwave" aria-labelledby="brainwave-title">
+<header><p class="eyebrow">Previous single</p>
+<img class="cover" src="/brainwave/brainwave-cover.jpg" width="1200" height="1200" alt="Brainwave single artwork by Adam Menzies">
+<p class="artist">Yandl Shyr</p><h2 id="brainwave-title">Brainwave</h2><p>Lead single from <em>EAD Vol II</em></p></header>
+<nav aria-label="Listen to Brainwave"><ul>
+<li><a class="platform" href="https://open.spotify.com/track/5pVeAL9ZhpK2hKZMSHEI2K">Spotify</a></li>
+<li><a class="platform" href="https://music.apple.com/gb/song/brainwave/6841993346">Apple Music</a></li>
+<li><a class="platform" href="https://music.youtube.com/watch?v=A6HP8PY1Bdo">YouTube Music</a></li>
+<li><a class="platform" href="https://music.amazon.com/albums/B0HTK6C1QQ?trackAsin=B0HTK3R9Q5">Amazon Music</a></li>
+<li><a class="platform" href="https://www.deezer.com/track/4452927731">Deezer</a></li>
+<li><a class="platform" href="https://tidal.com/track/584278781">TIDAL</a></li>
+<li><a class="platform" href="https://www.youtube.com/watch?v=A6HP8PY1Bdo">YouTube</a></li>
+<li><a class="platform" href="https://music.apple.com/gb/album/brainwave-single/6841993344?i=6841993346&amp;app=itunes">iTunes</a></li>
+</ul></nav>
+</article>
+<footer><strong>EAD Vol II</strong> · <time datetime="2027-02-05">5 February 2027</time></footer>
+</main>
+<script>
+const epk = document.getElementById('hoarders-epk');
+document.querySelector('.press').addEventListener('click', () => { epk.open = true; });
+if (location.hash === '#hoarders-epk') epk.open = true;
+</script>
 </body>
 </html>
+
