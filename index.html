@@ -26,7 +26,7 @@
 :root{--lilac:#dec9de}body{background:var(--lilac)}
 main{padding:0;overflow:hidden;border-inline:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
 .record{padding:1.45rem 1.125rem 1.6rem}.record+.record{border-top:1px solid var(--ink)}
-#brainwave{background:var(--mint)}h2{margin:.12em 0 0;font:700 clamp(2.65rem,11vw,4rem)/1 Georgia,serif;letter-spacing:-.045em}
+#ponderosa{background:#f3be95}#brainwave{background:var(--mint)}h2{margin:.12em 0 0;font:700 clamp(2.65rem,11vw,4rem)/1 Georgia,serif;letter-spacing:-.045em}
 .eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;font-weight:760;margin:0 0 .55rem}
 .press{display:block;text-align:center;color:inherit;text-underline-offset:.2em;font-size:.91rem;font-weight:760;margin:0 0 .7rem}
 footer{margin:0;padding:1rem 0 1.2rem;border-top:1px solid var(--ink);background:var(--mint)}
@@ -39,6 +39,26 @@ footer{margin:0;padding:1rem 0 1.2rem;border-top:1px solid var(--ink);background
 </head>
 <body><main>
 <header class="hub"><h1>EAD</h1></header>
+<article class="record" id="ponderosa" aria-labelledby="ponderosa-title">
+<header><p class="eyebrow">New single · Out now</p>
+<img class="cover" src="/ponderosa-cover.webp" width="1200" height="1200" alt="Ponderosa single artwork by Adam Menzies" fetchpriority="high">
+<p class="artist">Yandl Shyr</p>
+<h2 id="ponderosa-title">Ponderosa</h2>
+<p>Third single from <em>EAD Vol II</em></p>
+</header>
+<a class="press" href="#ponderosa-epk">Radio, DJ &amp; press EPK</a>
+<nav aria-label="Listen to Ponderosa"><ul>
+<li><a class="platform" href="https://open.spotify.com/album/3pxSDHRPbyM2Rsrtciznfx">Spotify</a></li>
+<li><a class="platform" href="https://music.apple.com/us/album/ponderosa-single/6841890947">Apple Music</a></li>
+<li><a class="platform" href="https://www.amazon.com/gp/product/B0HTJCQK1Z">Amazon Music</a></li>
+<li><a class="platform" href="https://distrokid.com/hyperfollow/yandlshyr/ponderosa">More platforms</a></li>
+</ul></nav>
+<details id="ponderosa-epk"><summary>Radio, DJ &amp; press EPK</summary>
+<p>Ponderosa puts an uplifting groove under a lyric about a mind that won’t slow down. The music keeps moving while the words keep circling back.</p>
+<p>3:16 · ISRC QTAFG2638411 · Released 1 January 2027</p>
+<p>Written, performed and produced by Yandl Shyr. Mixed and mastered by Tom Smith (Son of Philip) at TGS Mastering. Artwork by Adam Menzies.</p>
+</details>
+</article>
 <section class="record replay" id="radio-alhara" aria-labelledby="radio-alhara-title">
 <div class="replay-hero"><div><p class="eyebrow">Radio Alhara · Replay</p><h2 id="radio-alhara-title">EAD on Air #1</h2><p>Yandl Shyr’s guest mix</p><p><time datetime="2026-12-20">20 December 2026</time> · 54:37</p></div><img class="replay-art" src="/ead-on-air-1-replay-cover.png" width="1080" height="1080" alt="EAD on Air #1 replay cover with Yandl Shyr and Radio Alhara logos and the broadcast listing" fetchpriority="high"></div>
 <iframe title="Mixcloud player: EAD on Air #1 · Radio Alhara" src="https://player-widget.mixcloud.com/widget/iframe/?26=1&amp;hide_cover=1&amp;mini=1&amp;feed=%2Fyandlshyr%2Fead-on-air-1-radio-alhara%2F" width="100%" height="70" allow="encrypted-media; fullscreen" loading="lazy"></iframe>
@@ -102,10 +122,14 @@ footer{margin:0;padding:1rem 0 1.2rem;border-top:1px solid var(--ink);background
 <footer><strong>EAD Vol II</strong> · <time datetime="2027-02-05">5 February 2027</time></footer>
 </main>
 <script>
-const epk = document.getElementById('hoarders-epk');
-document.querySelector('.press').addEventListener('click', () => { epk.open = true; });
-if (location.hash === '#hoarders-epk') epk.open = true;
+document.querySelectorAll('.press').forEach(link => {
+  const epk = document.getElementById(link.hash.slice(1));
+  if (!epk) return;
+  link.addEventListener('click', () => { epk.open = true; });
+  if (location.hash === link.hash) epk.open = true;
+});
 </script>
 </body>
 </html>
+
 
